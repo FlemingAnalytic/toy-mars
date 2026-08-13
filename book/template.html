@@ -355,6 +355,51 @@ pre.out {
 .tryit li::marker { color: var(--mars-rust); font-family: var(--mono); font-size: 9pt; }
 .tryit code { background: none; padding: 0; color: var(--ink); }
 
+/* --- screen ------------------------------------------------------------ */
+/*
+   Everything above is the book as it is printed. On paper "code takes the
+   full width" means A4; in a browser it meant whatever .sheet allowed, so a
+   1600px monitor showed a 660px column with a hand's width of empty page
+   either side. That is a print stylesheet leaking onto a screen.
+
+   Reading on a screen wants two things paper does not: a bigger typeface,
+   because a monitor is further from your eyes than a page, and code set
+   large enough to read without leaning in. So the sheet grows, the code
+   grows more, and prose keeps its 33em measure because a ninety-character
+   line is no more readable lit from behind than it is in ink.
+
+   Code blocks are sized to their contents rather than to the sheet. The
+   programs are written to 79 columns and the terminal output runs a little
+   wider, so each gets the width its own content needs and no more. Note
+   that the line-number gutter lives inside pre.code and eats about five
+   characters of it, which is why 86ch was not enough to hold 79 columns.
+*/
+@media screen {
+  body { font-size: 16px; }
+  .sheet { max-width: 62em; padding: 0 28px; }
+  pre.code { max-width: 92ch; }
+  pre.out  { max-width: 104ch; }
+  pre.code { font-size: 13.5px; line-height: 1.5; }
+  pre.out  { font-size: 12.5px; line-height: 1.45; }
+  pre.defs { font-size: 13px; }
+  .meets, .warn, .tryit li { font-size: 15px; }
+  .cover h1 { font-size: 64px; }
+  .cover .sub { font-size: 19px; }
+  .chapter h2 { font-size: 34px; }
+  .matter h2 { font-size: 28px; }
+}
+
+/* A phone gets the measure back: at this width the 33em cap never binds, and
+   the padding matters more than anything else on the page. */
+@media screen and (max-width: 700px) {
+  body { font-size: 15px; }
+  .sheet { padding: 0 18px; }
+  pre.code { font-size: 11px; }
+  pre.out  { font-size: 10.5px; }
+  .cover h1 { font-size: 44px; }
+  .chapter h2 { font-size: 26px; }
+}
+
 /* --- screen only ------------------------------------------------------- */
 
 .screenonly {
