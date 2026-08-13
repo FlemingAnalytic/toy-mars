@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lesson 11 - Who is allowed to do that?
 
-    python3 lesson11_who_may_do_what.py
+    python3 learn/lesson11_who_may_do_what.py
 
 Lesson 7 proved that a message came from a node the mission knows. That is a
 different question from whether the *person* behind it is allowed to send it.

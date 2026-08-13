@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lesson 5 - Six minutes of silence.
 
-    python3 lesson05_light_takes_time.py
+    python3 learn/lesson05_light_takes_time.py
 
 Everything so far has been about whether a message *can* get through. This
 lesson is about the fact that it takes minutes to do it, and what that does

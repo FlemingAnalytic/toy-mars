@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lesson 6 - When there is no route at all.
 
-    python3 lesson06_store_and_forward.py
+    python3 learn/lesson06_store_and_forward.py
 
 Lesson 4 could fail. Sometimes there is genuinely no chain of spacecraft
 between a rover and Earth, and no amount of searching invents one.

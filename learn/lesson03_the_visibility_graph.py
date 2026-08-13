@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lesson 3 - The network is a shape that changes every minute.
 
-    python3 lesson03_the_visibility_graph.py
+    python3 learn/lesson03_the_visibility_graph.py
 
 Lesson 2 answered "can these two see each other". Ask that question for every
 pair of nodes at one instant and you get a *graph*: who is connected to whom,

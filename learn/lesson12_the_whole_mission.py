@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lesson 12 - All of it at once.
 
-    python3 lesson12_the_whole_mission.py
+    python3 learn/lesson12_the_whole_mission.py
 
 Eleven lessons, eleven pieces. This one bolts them together and runs a
 mission: an engineer signs in, is checked against a permission matrix, issues

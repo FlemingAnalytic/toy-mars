@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lesson 7 - Everyone in the middle is hostile.
 
-    python3 lesson07_sealing_a_message.py
+    python3 learn/lesson07_sealing_a_message.py
 
 Every byte a rover sends crosses hardware the mission does not own: relays,
 foreign ground stations, terrestrial fibre. The design assumes all of it is

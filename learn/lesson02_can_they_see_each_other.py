@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lesson 2 - Can they see each other?
 
-    python3 lesson02_can_they_see_each_other.py
+    python3 learn/lesson02_can_they_see_each_other.py
 
 Radio goes in straight lines. Mars is a solid ball three thousand kilometres
 across sitting in the middle of everything. So the question "can A talk to B"

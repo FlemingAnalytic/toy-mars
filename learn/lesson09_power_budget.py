@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lesson 9 - The dust storm that turns the sun off.
 
-    python3 lesson09_power_budget.py
+    python3 learn/lesson09_power_budget.py
 
 Everything so far assumed the rover was alive to send anything. This lesson
 is about the thing that decides whether it is.

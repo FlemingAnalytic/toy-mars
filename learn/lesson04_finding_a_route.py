@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lesson 4 - Finding a way home.
 
-    python3 lesson04_finding_a_route.py
+    python3 learn/lesson04_finding_a_route.py
 
 A rover has data and wants Earth. It cannot see Earth - it has no antenna for
 that. It can see one or two relays. Those relays can see each other, and some

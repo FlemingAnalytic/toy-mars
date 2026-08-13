@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lesson 10 - A machine that has to be safe with nobody watching.
 
-    python3 lesson10_rover_state_machine.py
+    python3 learn/lesson10_rover_state_machine.py
 
 The rover is a state machine. It is in exactly one state, it accepts one
 command at a time, and it takes real time to do anything. Drilling nine

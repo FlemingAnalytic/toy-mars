@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lesson 1 - Where everything is.
 
-    python3 lesson01_where_things_are.py
+    python3 learn/lesson01_where_things_are.py
 
 Nothing in this mission works until you can answer one question: at time t,
 where is each thing? A rover is stuck to a spinning planet. A relay is

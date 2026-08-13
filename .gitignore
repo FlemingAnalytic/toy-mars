@@ -1,10 +1,6 @@
+# The lessons need nothing installed and write nothing. This is here for
+# the byproducts of running them, and for whatever an editor leaves behind.
 __pycache__/
 *.py[cod]
-.pytest_cache/
 .venv/
 .DS_Store
-
-# The PDF is committed on purpose - it is the point of the repository, and a
-# reader should not need a renderer installed to get the book. The HTML the
-# same build produces is 700 KB of generated markup with no such excuse.
-toy-mars.html

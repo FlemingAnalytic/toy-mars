@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Run every lesson in order.
 
-    python3 run_all.py            all twelve, back to back
-    python3 run_all.py 4 7        just lessons 4 and 7
+    python3 learn/run_all.py            all twelve, back to back
+    python3 learn/run_all.py 4 7        just lessons 4 and 7
 
 Useful for checking the whole course still runs after you have edited
 something, and for skimming the output of all of it in one scroll. The

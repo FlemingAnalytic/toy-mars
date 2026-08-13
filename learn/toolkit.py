@@ -7,7 +7,7 @@ The less obvious one: it is your first Python module. Every lesson starts with
     from toolkit import head, show, try_this
 
 which works because Python puts the *directory of the script you ran* on the
-import path. Run ``python3 lesson01_where_things_are.py`` from anywhere
+import path. Run ``python3 learn/lesson01_where_things_are.py`` from anywhere
 and ``learn/`` is searched for ``toolkit.py``, so the import resolves. That is
 the whole mechanism behind ``import`` - a name, and a list of places to look.
 """

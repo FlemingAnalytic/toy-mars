@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Lesson 8 - The attack where nothing is forged.
 
-    python3 lesson08_replay_and_freshness.py
+    python3 learn/lesson08_replay_and_freshness.py
 
 Lesson 7 made a message impossible to read, edit or forge. There is one
 attack left that needs none of those things: record a valid message and send
